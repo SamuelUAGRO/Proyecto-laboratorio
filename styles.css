@@ -172,3 +172,25 @@ a.btn.secondary:hover, a.btn.secondary:focus {
     padding: 0;
   }
 }
+.notification {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: rgba(18, 26, 47, 0.98);
+      color: #7aa2ff;
+      padding: 15px 20px;
+      border-radius: 10px;
+      box-shadow: 0 8px 32px 0 rgba(32, 0, 64, 0.25);
+      font-family: 'Poppins', Arial, sans-serif;
+      font-size: 1rem;
+      font-weight: 600;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.3s, transform 0.3s;
+      z-index: 1000;
+      border-left: 4px solid #43e68b;
+    }
+    .notification.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
